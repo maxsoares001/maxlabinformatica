@@ -205,6 +205,10 @@ body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #333;
 .img-12 {
     background-image: url('https://lh3.googleusercontent.com/d/1nBwSXTW77nM0qDnQw66G5JCkWR00LWD_');
 }
+/* Link para a Imagem 13 */
+.img-13 {
+    background-image: url('https://lh3.googleusercontent.com/d/1MjMJkAdsKwjPe3eirGkWF2Mm5C2pvmHp');
+}
 
 /* Container do item - agora ele controla o corte da imagem */
 .portfolio-item {
@@ -293,4 +297,73 @@ body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #333;
     font-weight: bold;
     color: #333;
     font-family: sans-serif;
+}
+/* Botão principal da FAQ */
+.btn-faq-principal {
+    background-color: #2ecc71;
+    color: #ffffff;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.btn-faq-principal:hover {
+    opacity: 0.92;
+}
+
+/* Lista de tópicos */
+.faq-lista {
+    display: none;
+    margin-top: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px 16px;
+    background-color: #ffffff;
+}
+
+.faq-lista.aberta {
+    display: block;
+}
+
+/* Cada tópico */
+.faq-lista details {
+    border-bottom: 1px solid #ececec;
+    padding: 12px 0;
+}
+
+.faq-lista details:last-child {
+    border-bottom: none;
+}
+
+.faq-lista summary {
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-lista summary::after {
+    content: "+";
+    font-size: 20px;
+    font-weight: bold;
+    color: #2ecc71;
+}
+
+.faq-lista details[open] summary::after {
+    content: "−";
+}
+
+.faq-lista details p {
+    margin-top: 10px;
+    line-height: 1.5;
 }
